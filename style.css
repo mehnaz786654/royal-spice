@@ -1,0 +1,772 @@
+/* Variables for Easy Changes */
+:root {
+    --gold: #D4AF37;
+    --black: #0F0F0F;
+    --dark-grey: #1A1A1A;
+    --white: #ffffff;
+    --font-main: 'Poppins', sans-serif;
+    --font-heading: 'Playfair Display', serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    position: relative;
+    font-family: var(--font-main);
+    background-color: var(--black);
+    color: var(--white);
+    overflow-x: hidden;
+}
+
+/* Navbar Style */
+.navbar {
+   display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 1000;
+    background: rgba(15, 15, 15, 0.9);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+.logo {
+    font-family: var(--font-heading);
+    font-size: 29px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span { color: var(--gold); }
+
+.nav-links {
+   display: flex;
+   flex-direction: row;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    position: static;
+    background: transparent;
+    width: auto;
+}
+.menu-toggle {
+    display: none; /* Desktop par Hamburger chhupa rahega */
+}
+.menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background: var(--gold);
+    transition: 0.3s;
+}
+
+.nav-links a {
+   text-decoration: none;
+    color: var(--white);
+    font-weight: 400;
+    transition: 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--gold);
+}
+
+.btn-res {
+    background: var(--gold);
+    color: var(--black) !important;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-weight: 600 !important;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('images/photo-1514362545857-3bc16c4c7d1b.jfif'); /* Sample Luxury Food Image */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+}
+
+.hero-content h1 {
+    font-family: var(--font-heading);
+    font-size: 60px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span { color: var(--gold); }
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #ccc;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: var(--black);
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+.btn-outline {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 12px 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-gold:hover { background: #b8962d; }
+.menu-section {
+    padding: 100px 8%;
+    background-color: var(--black);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title span {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 15px;
+}
+
+.section-title h2 {
+    font-family: var(--font-heading);
+    font-size: 40px;
+    margin-top: 10px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.menu-card {
+    background: var(--dark-grey);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.card-img {
+    position: relative;
+    height: 250px;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.price {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: var(--gold);
+    color: var(--black);
+    padding: 5px 15px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.card-info {
+    padding: 25px;
+    text-align: center;
+}
+
+.card-info h3 {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.card-info p {
+    color: #aaa;
+    font-size: 15px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.order-btn {
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 10px 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.menu-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+    border-color: var(--gold);
+}
+
+.order-btn:hover {
+    background: var(--gold);
+    color: var(--black);
+}
+.about-section {
+    padding: 100px 8%;
+    background-color: var(--dark-grey); /* A contrasting dark grey background */
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 80px; /* Badi screen par ample spacing */
+    flex-wrap: wrap; /* Standard for responsiveness */
+}
+
+.about-img-wrapper,
+.about-text-wrapper {
+    flex: 1;
+    min-width: 400px; /* Prevents text and image from shrinking too small */
+}
+
+/* LEFT SIDE: Image styling */
+.about-img-wrapper {
+    position: relative;
+    padding: 30px; /* Space for the border frame to show */
+}
+
+.about-img-wrapper img {
+    width: 100%;
+    height: 500px; /* Set a substantial height for large screens */
+    object-fit: cover; /* Photo stretch nahi hogi */
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5); /* Image ko elevate karne ke liye */
+    position: relative;
+    z-index: 2; /* Border frame se upar */
+}
+
+/* Decorative Gold Frame */
+.img-frame {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 80%; /* Box se thoda hat kar */
+    height: 90%; /* Box se thoda niche */
+    border: 4px solid var(--gold);
+    border-radius: 10px;
+    z-index: 1; /* Image ke peeche */
+}
+
+/* RIGHT SIDE: Text styling */
+.about-text-wrapper h2 {
+    font-family: var(--font-heading);
+    font-size: 48px; /* Standard title size for large monitors */
+    margin: 15px 0 25px;
+    line-height: 1.2;
+}
+
+.about-text-wrapper p {
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    font-size: 18px; /* Badi screen readability */
+}
+
+.section-title.text-left {
+    text-align: left;
+    margin-bottom: 0;
+}
+
+/* Ensuring buttons are aligned properly in the flow */
+.about-text-wrapper .btn-gold {
+    display: inline-block;
+    margin-top: 15px;
+}
+.testimonials {
+    padding: 100px 8%;
+    background-color: var(--black);
+}
+
+.testi-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.testi-card {
+    background: var(--dark-grey);
+    padding: 40px;
+    border-radius: 15px;
+    flex: 1;
+    min-width: 300px;
+    max-width: 450px;
+    border-bottom: 4px solid var(--gold);
+    transition: 0.3s;
+}
+
+.stars {
+    color: var(--gold);
+    margin-bottom: 15px;
+    font-size: 19px;
+}
+
+.testi-card p {
+    font-style: italic;
+    color: #ccc;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.guest-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.guest-info img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+}
+
+.guest-info h4 {
+    font-size: 18px;
+    color: var(--white);
+}
+
+.guest-info span {
+    font-size: 13px;
+    color: var(--gold);
+}
+
+.testi-card:hover {
+    transform: translateY(-10px);
+}
+.gallery-section {
+    padding: 100px 8%;
+    background-color: var(--dark-grey);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+/* Golden Overlay on Hover */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(212, 175, 55, 0.7); /* Transparent Gold */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+.plus-icon {
+    color: var(--black);
+    font-size: 48px;
+    font-weight: bold;
+    font-style: normal;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1); /* Zoom effect */
+}
+
+.gallery-item:hover .overlay {
+    opacity: 1; /* Show gold color */
+}
+.reservation-section {
+    padding: 120px 8%;
+    /* Yahan humne ek dark overlay (0.8 opacity) aur background image mix ki hai */
+    background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)), 
+                url('images/photo-1514362545857-3bc16c4c7d1b.jfif');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Isse scroll karte waqt image piche rukhi rahegi (Parallax) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container details consistent with overall layout structure */
+.res-container {
+    background: #ffffff; /* Soft White */
+    padding: 60px 80px; /* Badi screens par zyada left-right padding */
+    border-radius: 20px;
+    border: 3px solid var(--gold); /* Maintaining brand identity */
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 40px 80px rgba(0,0,0,0.6);
+}
+
+/* Updated Text Hierarchy based on overall structure diagram */
+.res-content span {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 15px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Form ke andar ka text ab dark hona chahiye */
+.res-content h2 {
+    font-family: var(--font-heading);
+    color: var(--black);
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.res-content p {
+    color: #444; /* Standard deep grey for readability on large monitors */
+    margin-bottom: 50px;
+    font-size: 18px;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+/* Inputs styling for White Background */
+.res-form input, .res-form select {
+    background: #f9f9f9; /* Light grey background for inputs */
+    border: 1px solid #ddd;
+    color: #333; /* Dark text inside inputs */
+}
+
+/* Adding depth to inputs on focus based on interaction design diagram */
+.res-form input:focus, .res-form select:focus {
+    border-color: var(--gold);
+    background: #fff;
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.1);
+}
+
+/* Ensuring standard element sizes and positioning for better layout structure */
+.res-form input::placeholder {
+    color: #999;
+}
+/* THE INPUTS: Refined and balanced based on image architecture detail pattern */
+.res-form {
+    margin-top: 40px;
+}
+/* Ensuring standard input sizes are used in standard grid patterns for desktops */
+.input-group {
+    display: flex;
+    gap: 30px; /* Badi screen space */
+    margin-bottom: 25px;
+}
+/* Standard visual hierarchy elements based on pattern diagram */
+.res-form input, .res-form select {
+    flex: 1;
+    padding: 18px 25px; /* Comfortable padding for mouse interaction */
+    background: #fdfdfd; /* Extremely light grey to keep it clean */
+    border: 1px solid #e0e0e0; /* Almost invisible border */
+    color: #222; /* Dark text for contrast */
+    border-radius: 8px; /* Classic modern curve */
+    font-family: var(--font-main);
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+/* Confirm Reservation Button matching interaction detailed diagrams */
+.btn-gold-full {
+    width: 100%;
+    padding: 20px; /* Premium button size */
+    background: var(--gold);
+    color: var(--black);
+    border: none;
+    font-weight: 700;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.3s, transform 0.2s;
+    margin-top: 20px;
+}
+.btn-gold-full:hover {
+    background: #b8962d;
+    transform: translateY(-3px);
+}
+.main-footer {
+    background-color: #050505;
+    padding: 80px 8% 20px;
+    border-top: 1px solid rgba(212, 175, 55, 0.2);
+    color: #fff;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+.footer-col h3 {
+    font-family: var(--font-heading);
+    color: var(--gold);
+    margin-bottom: 25px;
+    font-size: 24px;
+    position: relative;
+}
+
+.footer-col h3::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background: var(--gold);
+}
+
+.footer-col p {
+    color: #aaa;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+    color: #aaa;
+}
+
+.footer-col ul li span {
+    color: var(--white);
+    display: block;
+    font-weight: 600;
+}
+
+.status {
+    color: var(--gold) !important;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Social Icons Placeholder */
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    width: 35px;
+    height: 35px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    border-radius: 50%;
+    transition: 0.3s;
+    font-size: 13px;
+}
+
+.social-links a:hover {
+    background: var(--gold);
+    color: var(--black);
+}
+
+/* Newsletter */
+.newsletter {
+    display: flex;
+    margin-top: 20px;
+}
+
+.newsletter input {
+    padding: 10px;
+    background: #111;
+    border: 1px solid #333;
+    color: #fff;
+    flex: 1;
+    border-radius: 5px 0 0 5px;
+}
+
+.newsletter button {
+    background: var(--gold);
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid #222;
+    color: #555;
+    font-size: 15px;
+}
+/* Hamburger Icon Styling */
+.menu-toggle {
+    display: block;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: var(--gold);
+    margin: 5px;
+    transition: 0.3s;
+}
+
+/* Mobile Menu Slide Down */
+
+
+.nav-links.active {
+    display: flex; /* Show when active class is added */
+}
+.menu-toggle {
+    display: none; /* Desktop par Hamburger chhupa rahega */
+}
+
+
+/* --- RESPONSIVE MEDIA QUERIES --- */
+
+@media (max-width: 992px) {
+    .hero-content h1 {
+        font-size: 48px;
+    }
+    
+    .about-container {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Navbar Mobile */
+    .nav-links {
+        display: none !important; /* Mobile par default mein menu band rahega */
+        flex-direction: column !important;
+        position: absolute;
+        top: 80px; /* Navbar ke niche se shuru hoga */
+        left: 0;
+        width: 100%;
+        background: #0F0F0F;
+        padding: 40px 0;
+        text-align: center;
+        border-bottom: 2px solid var(--gold);
+    }
+    .navbar {
+        padding: 15px 5%;
+    }
+    .menu-toggle {
+        display: flex; /* Mobile par 3 lines dikhengi */
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+    }
+    /* Jab JavaScript 'active' class add karega, tab menu dikhega */
+    .nav-links.active {
+        display: flex !important;
+    }
+
+    .nav-links li a {
+        font-size: 19px;
+    }
+
+    /* Hero Section */
+    .hero {
+        text-align: center;
+        padding: 0 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    /* About Section - Stack items vertically */
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-img-wrapper, .about-text-wrapper {
+        min-width: 100%;
+    }
+
+    .about-img-wrapper img {
+        height: 350px;
+    }
+
+    /* Reservation Form - Make inputs full width */
+    .input-group {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .res-container {
+        padding: 40px 20px;
+    }
+
+    /* Testimonials & Gallery */
+    .testi-grid, .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .btn-gold, .btn-outline {
+        display: block;
+        margin: 10px 0;
+        width: 100%;
+        text-align: center;
+    }
+}
